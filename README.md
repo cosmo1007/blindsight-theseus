@@ -14,3 +14,16 @@ Also in this repository:
 
 - [theseus_layout.png](theseus_layout.png) — a 2D side-view schematic of the same layout
 - [theseus_3d.mp4](theseus_3d.mp4) — a short orbit video of the spinning model
+- [solar-system-to-oort-cloud.png](solar-system-to-oort-cloud.png) — map of the solar system out to the Oort Cloud (where Theseus wakes up), made for this reading
+
+## Finding things later
+
+The full reading folder lives on the MacBook Pro at `Desktop/0 grokbots/literature/Blindsight - Peter Watts/`:
+
+- `Blindsight ledger.md` — every question asked while reading, with answers
+- `Book/` — the novel with Watts's endnotes (PDF, ePub, text), from [archive.org](https://archive.org/details/PeterWattsBlindsight)
+- `Diagrams/` — this 2D schematic, the 3D model (`theseus_3d.html`), and the video
+- `Maps/` — the solar system map
+- `README.md` — an index of the folder
+
+Watts's own drawing of the ship (archived): [Theseus: Gross Axial Morphology](https://web.archive.org/web/20061025165851/http://www.rifters.com/blindsight/theseus.htm)
